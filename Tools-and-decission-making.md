@@ -19,7 +19,7 @@ This might change to yarn at some point. Yarn seems to still be better in a coup
 We will check back on this in the future. 
 Other alternatives like pnpn were not considered as we try to stay mainstream. 
 
-Check again around 2021-06/07
+**Check again around 2021-06/07**
 
 ### [Tailwind](https://tailwindcss.com/) CSS organisation
 
@@ -38,13 +38,6 @@ JS heavy sites are a modern aproach (eg. single site pages that rely heavy on Re
 Avoiding heavy frontend js frameworks is one key for that. Reducing the use of JS all together is a good idea.
 We try to focus on modern JS, in the best case don't use jQuery at all (which anyway often leads to hard to maintain js code) and lean into Alpine Js if needed. 
 Similar to Tailwind Alpine code is directly added in the HTML code (which adds a bit of bloat there) and is easy to understand, fast to write and clear to maintain. We hope to keep the JS footprint slim and the site easy to maintain. 
-
-### [Timber](https://timber.github.io/docs/) as candidate for Templating
-
-PHP was originally started as a templating language for HTML. But it grew big and reached a point were there were templating languages created for PHP.
-Timber is a tool for using Twig with WordPress. Twig is rooted in the Symfony project and is widely used and supported in PHP land. 
-An alterntive would be Blade (as supported by Sage). 
-Blade is quite a bit simpler than Twig and very popular in the Laravel world (where it is rooted at) but not very much used outside of it. 
 
 ### Going for [PHP Standards](https://www.php-fig.org/)
 
@@ -69,11 +62,21 @@ We most likely will use Webpack for optimising our assets and as a low level tas
 
 Alternatives: Laravel Mix, Gulp, WPack.io 
 
-### Testing
-
-not yet decided
-
 ### Theme inspirationen
 [AWPS](https://github.com/Alecaddd/awps)  
 [WP Rig](https://github.com/wprig/wprig)  
 [Granola](https://gitlab.com/wholegrain/granola)  
+
+## Next to come / decide
+
+### [Timber](https://timber.github.io/docs/) as candidate for Templating
+
+PHP was originally started as a templating language for HTML. But it grew big and reached a point were there were templating languages created for PHP.
+Timber is a tool for using Twig with WordPress. Twig is rooted in the Symfony project and is widely used and supported in PHP land. 
+An alterntive would be Blade (as supported by Sage). 
+Blade is quite a bit simpler than Twig and very popular in the Laravel world (where it is rooted at) but not very much used outside of it. 
+
+
+### Testing
+
+not yet decided
