@@ -74,6 +74,6 @@ Alternatives: Laravel Mix, Gulp, WPack.io
 not yet decided
 
 ### Theme inspirationen
-[AWPS](https://github.com/Alecaddd/awps)
-[WP Rig](https://github.com/wprig/wprig)
-[Granola](https://gitlab.com/wholegrain/granola)
+[AWPS](https://github.com/Alecaddd/awps)  
+[WP Rig](https://github.com/wprig/wprig)  
+[Granola](https://gitlab.com/wholegrain/granola)  
