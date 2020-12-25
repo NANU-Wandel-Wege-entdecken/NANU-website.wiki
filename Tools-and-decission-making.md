@@ -86,3 +86,15 @@ Blade is quite a bit simpler than Twig and very popular in the Laravel world (wh
 ### Testing
 
 not yet decided
+
+
+## Criteria
+
+if there are multiple options that are similiar suitable, prefer:
+  - more popular tools (to have a greater community, more chances for support etc)
+  - the tool with better documentation
+  - the more current maintained tool
+  - a tool that works more generally (so we aquire knowledge that is also usable outside of WordPress, PHP, etc)
+  - more static results
+
+In best case, a tool is easy to be replaced.
