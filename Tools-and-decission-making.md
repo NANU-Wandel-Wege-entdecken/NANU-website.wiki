@@ -56,11 +56,17 @@ And NPM scripts.
 
 Alternative: directly use git hooks (downside: not so easy with teams)
 
-### Webpack
+### Asset Pipe Line
 
-We most likely will use Webpack for optimising our assets and as a low level task runner. Webpack can replace Gulp or similar for many tasks and seems popular and easier these days. 
+This decision is not the most clear.
+We will start with a Laravel Mix setup, which is a tool that builds on and simplifies Webpack.
+As soon as we go the next step of automatically optimize our builds we might change to standard Webpack or even go to gulp.
 
-Alternatives: Laravel Mix, Gulp, WPack.io 
+[WPack](https://github.com/swashata/wp-webpack-script) seems very promissing. But we are not yet super convinced. It simplifies some things, adds complexity to other ends. And I fear a bit unnecessary increased complexity in the output. 
+
+It best case the build tool/asset pipeline is easy to replace. 
+
+Alternatives: Laravel Mix, Gulp, [WPack](https://github.com/swashata/wp-webpack-script)
 
 ### Theme inspirationen
 [AWPS](https://github.com/Alecaddd/awps)  
