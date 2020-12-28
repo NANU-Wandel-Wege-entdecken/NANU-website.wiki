@@ -1,14 +1,23 @@
-#### Download Language Files via Composer
+### Repo Management / Composer Setup
+
+- Download Language Files via Composer
 https://github.com/inpsyde/wp-translation-downloader
 
-#### Make it possible to edit CPT Archive pages like a pot
-https://github.com/inpsyde/CptArchives
+- If WordPlate ever is not flexible/strong enough for us
+https://github.com/wecodemore/wpstarter/tree/version-3
 
-#### Speed up translation through caching translations (mo file content)
+### Performance / Caching / Speed
+
+- Speed up translation through caching translations (mo file content)
 https://github.com/inpsyde/translation-cache
 
-#### Remove Action / Filter that are hard/not possible to remove normally
+### Content handling
+
+- Make it possible to edit CPT Archive pages like a pot
+https://github.com/inpsyde/CptArchives
+
+### Extended WordPress Core Functions
+
+- Remove Action / Filter that are hard/not possible to remove normally
 https://github.com/inpsyde/objects-hooks-remover
 
-#### If WordPlate ever is not flexible/strong enough for us
-https://github.com/wecodemore/wpstarter/tree/version-3
