@@ -9,3 +9,6 @@ https://github.com/inpsyde/translation-cache
 
 ### Remove Action / Filter that are hard/not possible to remove normally
 https://github.com/inpsyde/objects-hooks-remover
+
+### If WordPlate ever is not flexible/strong enough for us
+https://github.com/wecodemore/wpstarter/tree/version-3
