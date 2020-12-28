@@ -6,3 +6,6 @@ https://github.com/inpsyde/CptArchives
 
 ### Speed up translation through caching translations (mo file content)
 https://github.com/inpsyde/translation-cache
+
+### Remove Action / Filter that are hard/not possible to remove normally
+https://github.com/inpsyde/objects-hooks-remover
