@@ -31,3 +31,4 @@ https://github.com/inpsyde/objects-hooks-remover
 - https://baseline.10up.com/ (partly including direct WP solution, A11Y considerations)
 - https://inclusive-components.design/ (great author, worth reading)
 - https://scottaohara.github.io/accessible_components/ 
+- https://frend.co/
