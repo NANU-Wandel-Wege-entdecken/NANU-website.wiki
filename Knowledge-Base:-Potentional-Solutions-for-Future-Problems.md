@@ -21,3 +21,6 @@ https://github.com/inpsyde/CptArchives
 - Remove Action / Filter that are hard/not possible to remove normally
 https://github.com/inpsyde/objects-hooks-remover
 
+### Privacy
+
+- Deleting personal data https://github.com/10up/wp-hammer
