@@ -28,4 +28,5 @@ https://github.com/inpsyde/objects-hooks-remover
 
 ### Componente Library and HTML-Snippits Best Practise
 
-- https://baseline.10up.com/
+- https://baseline.10up.com/ (partly including direct WP solution, A11Y considerations)
+- https://inclusive-components.design/ (great author, worth reading)
