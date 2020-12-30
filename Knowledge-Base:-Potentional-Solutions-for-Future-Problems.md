@@ -25,3 +25,7 @@ https://github.com/inpsyde/objects-hooks-remover
 
 - Deleting personal data https://github.com/10up/wp-hammer
 - Local Avatar instead of Gravatar (also Performance) https://github.com/10up/simple-local-avatars
+
+### Componente Library and HTML-Snippits Best Practise
+
+- https://baseline.10up.com/
