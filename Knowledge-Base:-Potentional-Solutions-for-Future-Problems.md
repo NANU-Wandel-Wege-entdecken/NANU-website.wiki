@@ -19,6 +19,10 @@ The idea: creating a theme that contains a couple of "update_options" and "delet
 - Speed up translation through caching translations (mo file content)
 https://github.com/inpsyde/translation-cache
 
+### Editing
+
+- Faster cross linking with #hashtag and @at referencing: https://github.com/rtCamp/mention-links
+
 ### Content handling
 
 - Make it possible to edit CPT Archive pages like a pot
