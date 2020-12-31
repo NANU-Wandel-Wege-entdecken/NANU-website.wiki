@@ -1,3 +1,7 @@
+### Plugins
+
+- Co Authors: https://wordpress.org/plugins/co-authors-plus/
+
 ### Repo Management / Composer Setup
 
 - Download Language Files via Composer
