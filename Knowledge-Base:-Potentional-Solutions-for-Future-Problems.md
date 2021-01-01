@@ -4,8 +4,12 @@
 
 ### Repo Management / Composer Setup
 
+- activate plugins depending on environment: https://github.com/PrimeTimeCode/wp-plugin-activation-manifest
+
 - Download Language Files via Composer
 https://github.com/inpsyde/wp-translation-downloader
+
+- generate .env from wp-cli (so could be part of a script): https://github.com/aaemnnosttv/wp-cli-dotenv-command
 
 - If WordPlate ever is not flexible/strong enough for us
 https://github.com/wecodemore/wpstarter/tree/version-3
@@ -45,7 +49,3 @@ https://github.com/inpsyde/objects-hooks-remover
 - https://scottaohara.github.io/accessible_components/ 
 - https://frend.co/
 
-### Automatization of Repo
-
-- generate .env from wp-cli (so could be part of a script): https://github.com/aaemnnosttv/wp-cli-dotenv-command  
-- 
