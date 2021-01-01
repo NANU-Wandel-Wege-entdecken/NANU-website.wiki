@@ -41,7 +41,7 @@ https://github.com/inpsyde/objects-hooks-remover
 
 ### Privacy
 
-- Deleting personal data https://github.com/10up/wp-hammer
+- Deleting personal data https://github.com/10up/wp-hammer or https://github.com/nullvariable/wpcli-gdpr-sanitizer
 - Local Avatar instead of Gravatar (also Performance) https://github.com/10up/simple-local-avatars
 
 ### Componente Library and HTML-Snippits Best Practise
