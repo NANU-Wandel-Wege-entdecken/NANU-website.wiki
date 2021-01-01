@@ -44,6 +44,10 @@ https://github.com/inpsyde/objects-hooks-remover
 - Deleting personal data https://github.com/10up/wp-hammer or https://github.com/nullvariable/wpcli-gdpr-sanitizer or framework agnostic: https://github.com/arrilot/data-anonymization
 - Local Avatar instead of Gravatar (also Performance) https://github.com/10up/simple-local-avatars
 
+### Measure Site Performance
+- https://www.sitespeed.io/ (open source tools)
+
+
 ### Componente Library and HTML-Snippits Best Practise
 
 - https://baseline.10up.com/ (partly including direct WP solution, A11Y considerations)
