@@ -18,6 +18,8 @@ WP Starter 3 is another setup to manage plugins etc. as composer dependencies. O
 - Hardcode Settings or tightening our process of fresh install: https://ithemes.com/how-to-hardcode-the-wordpress-setup-process/  
 The idea: creating a theme that contains a couple of "update_options" and "delete_post" etc. functions and - as its last will - changes the theme to the intended theme. That way, there can be basic clean up activites (deleting placeholder content etc) done - or this could be a way to ship hardcoded options that are forced by activating the theme (and landing back to the intended theme) - shit might also be done by a plugin with versioned options updates. 
 
+- automatic syncing tailwind colors to block editor colors: https://github.com/roots/palette-webpack-plugin (maybe just duplicating color values once is actually good enough ...)
+
 ### Performance / Caching / Speed
 
 - Speed up translation through caching translations (mo file content)
