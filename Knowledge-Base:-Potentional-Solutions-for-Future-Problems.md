@@ -44,3 +44,8 @@ https://github.com/inpsyde/objects-hooks-remover
 - https://inclusive-components.design/ (great author, worth reading)
 - https://scottaohara.github.io/accessible_components/ 
 - https://frend.co/
+
+### Automatization of Repo
+
+- generate .env from wp-cli (so could be part of a script): https://github.com/aaemnnosttv/wp-cli-dotenv-command  
+- 
