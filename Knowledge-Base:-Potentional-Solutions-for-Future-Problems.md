@@ -55,3 +55,6 @@ https://github.com/inpsyde/objects-hooks-remover
 - https://scottaohara.github.io/accessible_components/ 
 - https://frend.co/
 
+### Advanced WP / PHP Debugging
+
+- some helper functions that sounds nice: https://github.com/aaemnnosttv/dev-debug
